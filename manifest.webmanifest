@@ -1,0 +1,25 @@
+{
+  "name": "Grønt Landskap AS",
+  "short_name": "Grønt",
+  "description": "Grønt Landskap AS i Tromsø jobber med beplantning av hager og parkanlegg. Ta kontakt og fortell om uteområdet.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e6b5c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
